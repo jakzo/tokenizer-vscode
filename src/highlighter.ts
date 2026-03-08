@@ -184,7 +184,7 @@ export function updateDecorations(editor: vscode.TextEditor) {
 
   const config = vscode.workspace.getConfiguration("promptTokenizer");
   const functionName = config.get<string>("functionName", "prompt");
-  const tokenSet = config.get<string>("tokenSet", "cl100k_base");
+  const tokenSet = config.get<string>("tokenSet", "o200k_base");
   const opacity = config.get<number>("highlightOpacity", 0.1);
   const tokenizer = getTokenizer(tokenSet);
   const { tokenDecs, countDec } = getDecorationTypes(opacity);

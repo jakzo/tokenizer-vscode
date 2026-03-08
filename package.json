@@ -5,6 +5,10 @@
   "description": "Syntax highlights AI prompt tokens in template literals",
   "version": "1.0.0",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jakzo/tokenizer-vscode"
+  },
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -29,7 +33,7 @@
         },
         "promptTokenizer.tokenSet": {
           "type": "string",
-          "default": "cl100k_base",
+          "default": "o200k_base",
           "enum": [
             "o200k_base",
             "o200k_harmony",
